@@ -137,6 +137,18 @@ a { color: inherit; }
 .band-sub a:hover { color: var(--mint); }
 .get-lead { margin: 0 0 1.4rem !important; color: var(--ink-soft); }
 
+/* v2.4: 入手案内（App Store 版｜Windows／パソコン版）を帯の中に横並び */
+.band-get { max-width: var(--max); margin: 2.2rem auto 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.4rem clamp(2rem, 6vw, 5rem); }
+.get-col { min-width: 0; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.14); }
+.get-label { margin: 0 0 .8rem; color: #9bc7b3; font-size: .78rem; font-weight: 750; }
+.get-links { display: grid; gap: .5rem; justify-items: start; margin: 0; padding: 0; list-style: none; }
+.get-links li { min-width: 0; max-width: 100%; }
+.get-links .hero-link { min-height: 44px; max-width: 100%; overflow-wrap: anywhere; }
+.get-links .hero-link span { flex: none; }
+.get-notes { margin: 1.4rem 0 0; padding: 0; list-style: none; color: rgba(255,255,255,.72); font-size: .78rem; overflow-wrap: anywhere; }
+.get-notes li { margin: 0 0 .5rem; }
+.get-notes a { color: inherit; text-decoration: underline; text-underline-offset: .25rem; }
+
 .app-sections { max-width: var(--max); margin: 0 auto; padding: clamp(3.5rem, 7vw, 6.5rem) clamp(1.25rem, 4vw, 2rem); }
 .app-section { display: grid; grid-template-columns: 1fr 1fr; gap: 9vw; padding: clamp(2.5rem, 4.5vw, 3.8rem) 0; border-top: 1px solid var(--line); }
 .app-section:last-child { border-bottom: 1px solid var(--line); }
@@ -167,6 +179,7 @@ a { color: inherit; }
 .notfound p:not(.eyebrow) { margin: 0 0 2.4rem; color: var(--ink-soft); }
 
 @media (max-width: 820px) {
+  .band-get { grid-template-columns: minmax(0, 1fr); }
   .app-section { grid-template-columns: 1fr; gap: 1.6rem; }
   .other-list a { grid-template-columns: 2.5rem minmax(0, 1fr) auto; row-gap: .3rem; }
   .other-kicker { grid-column: 2; grid-row: 2; }
