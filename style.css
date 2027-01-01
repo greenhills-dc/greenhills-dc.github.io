@@ -148,6 +148,12 @@ a { color: inherit; }
 .get-notes { margin: 1.4rem 0 0; padding: 0; list-style: none; color: rgba(255,255,255,.72); font-size: .78rem; overflow-wrap: anywhere; }
 .get-notes li { margin: 0 0 .5rem; }
 .get-notes a { color: inherit; text-decoration: underline; text-underline-offset: .25rem; }
+.get-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.6rem; margin: -.7rem 0 .2rem; }
+.get-head .get-label { margin: 0; }
+.get-more { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font-size: .78rem; font-weight: 750; text-underline-offset: .3rem; }
+.get-more span { color: var(--accent); text-decoration: none; }
+.get-more:hover { color: var(--mint); }
+#browser-h { scroll-margin-top: 2.5rem; }
 
 .app-sections { max-width: var(--max); margin: 0 auto; padding: clamp(3.5rem, 7vw, 6.5rem) clamp(1.25rem, 4vw, 2rem); }
 .app-section { display: grid; grid-template-columns: 1fr 1fr; gap: 9vw; padding: clamp(2.5rem, 4.5vw, 3.8rem) 0; border-top: 1px solid var(--line); }
