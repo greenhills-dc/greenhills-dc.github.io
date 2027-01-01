@@ -161,6 +161,13 @@ a { color: inherit; }
 .link-list .detail-link { min-height: 44px; padding: .55rem 0; align-items: center; }
 .link-list + .rule-list { margin-top: 2rem; }
 
+/* v2.6: Stockage ブラウザ版の説明（小見出しと番号付きの手順） */
+.app-section > h3 { margin: 0; font-family: "Yu Mincho", "Hiragino Mincho ProN", serif; font-size: clamp(1.3rem, 2.2vw, 1.9rem); line-height: 1.35; font-weight: 500; letter-spacing: -.03em; }
+.h-sub { display: block; margin-top: .5rem; font-size: .55em; color: var(--ink-soft); letter-spacing: 0; }
+.step-list { counter-reset: step; }
+.step-list li { counter-increment: step; padding-left: 1.8rem; }
+.step-list li::before { content: counter(step) "."; top: 1rem; width: auto; height: auto; background: none; color: var(--accent); font-weight: 750; }
+
 .other-apps { background: var(--ink); color: var(--white); padding: clamp(4.5rem, 8vw, 7.5rem) clamp(1.25rem, 5vw, 4rem); }
 .other-inner { max-width: var(--max); margin: 0 auto; }
 .other-apps h2 { margin: 0 0 2.5rem; font-family: "Yu Mincho", "Hiragino Mincho ProN", serif; font-size: clamp(2rem, 3.8vw, 3.4rem); line-height: 1.28; font-weight: 500; letter-spacing: -.045em; }
